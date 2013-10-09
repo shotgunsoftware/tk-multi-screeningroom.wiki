@@ -9,17 +9,6 @@ Added option to jump into the web version of Screening Room
 *Details:*
 There are now two new configuration options which lets you toggle the items that are shown on the Shotgun menu. The first one is the one that lets you jump to Screening Room for RV - this is the functionality that we have had previously. The second one is a new option that allows a user to jump to the web version of Screening Room. This will pop up your default web browser and launch Screening Room there.
 
-# v0.1.6
-Added option to jump into the web version of Screening Room
-
-*Details:*
-There are now two new configuration options which lets you toggle the items
-that are shown on the Shotgun menu. The first one is the one that lets you 
-jump to Screening Room for RV - this is the functionality that we have had
-previously. The second one is a new option that allows a user to jump to the
-web version of Screening Room. This will pop up your default web browser
-and launch Screening Room there.
-
 # v0.1.5
 Renames and support for the new name Sgtk.
 
