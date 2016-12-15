@@ -4,6 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.3.2
+**2016-Dec-15**
+
+
+
+# v0.3.2
 **2016-Dec-14**
 
 Allows to launch RV using a shell function.
@@ -51,6 +56,8 @@ Added support for code reload.
 
 # v0.1.0
 Initial release
+
+
 
 
 
