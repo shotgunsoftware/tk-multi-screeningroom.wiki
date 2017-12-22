@@ -3,4 +3,4 @@ the Shotgun menu saying **Jump to Screening Room**. Clicking this button will la
 it at the current Shotgun Toolkit Context - for example a Shot, Asset or a Task. You can then use Screening Room to browse all submitted content.
 
 *Haven't heard about Screening Room?* Screening Room is Shotgun's feature for review and playback. 
-For more information, go here: [support.shotgunsoftware.com/entries/21684812](https://support.shotgunsoftware.com/entries/21684812)
+For more information, go here: [https://support.shotgunsoftware.com/hc/en-us/articles/221888287-Screening-Room](https://support.shotgunsoftware.com/hc/en-us/articles/221888287-Screening-Room)
