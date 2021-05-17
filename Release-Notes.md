@@ -5,6 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v0.4.1
 **2021-May-17**
+
 Adds multi selection support for Version entities in tk-shotgun.
 
 # v0.4.0
