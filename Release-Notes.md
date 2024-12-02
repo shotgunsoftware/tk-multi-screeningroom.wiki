@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.2
+**2024-Dec-2**
+
+Fix import syntax that could lead to bugs on file screeningroom.py
+
 # v0.6.1
 **2024-Sep-9**
 
